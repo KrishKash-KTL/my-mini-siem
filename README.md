@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/575e9df2-a473-4046-8062-a7fd95b430e2
+
 # 🛡️ Python-Based Mini SIEM Dashboard
 
 ## 🎯 Objective
